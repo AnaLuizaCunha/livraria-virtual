@@ -1,0 +1,26 @@
+.banner {
+  padding: 2.5rem 3.75rem 5.75rem 3.75rem;
+  display: block;
+  position: relative;
+}
+
+.banner > img {
+  width: 100%;
+}
+
+.banner > p {
+  position: absolute;
+  color: #ffffff;
+  font-family: var(--font);
+  width: 45%;
+  font-size: 52px;
+  font-weight: 800;
+  margin-left: 3.75rem;
+  margin-top: 5rem;
+  line-height: 1.2;
+}
+
+.banner > p > span {
+  color: #f0b861;
+  display: block;
+}
