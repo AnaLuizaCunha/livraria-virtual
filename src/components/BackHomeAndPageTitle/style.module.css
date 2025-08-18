@@ -1,0 +1,15 @@
+.backHomeAndPageTitle {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 0.625rem;
+  margin-bottom: 1.9688rem;
+  font-family: var(--font);
+  cursor: pointer;
+}
+
+.backHomeAndPageTitle > p {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--secondary-title-color);
+}
