@@ -1,0 +1,21 @@
+.inputContainer {
+  display: flex;
+  justify-content: center;
+  margin-top: 2.8125rem;
+  margin-bottom: 2.8125rem;
+}
+
+.input {
+  background-image: url("../../assets/Search.png");
+  font-family: var(--font);
+  font-size: 20px;
+  color: #09093766;
+  width: 60%;
+  background-repeat: no-repeat;
+  background-position: 1rem center;
+  padding-left: 3rem;
+  padding-top: 0.7188rem;
+  padding-bottom: 0.7188rem;
+  border: none;
+  background-color: var(--background-color);
+}
