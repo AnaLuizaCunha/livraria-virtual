@@ -1,0 +1,89 @@
+.pageDetails {
+  padding-left: 3.75rem;
+  padding-right: 3.75rem;
+  margin-top: 2.5rem;
+  font-family: var(--font);
+  margin-bottom: 6.1875rem;
+}
+
+.section {
+  display: flex;
+  gap: 5rem;
+}
+
+.bookCover {
+  background-color: var(--background-color);
+  width: 40%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 3.75rem;
+  border: solid 1px #0909371a;
+  border-radius: 4px;
+}
+
+.bookCover > img {
+  width: 18.75rem;
+  height: 28.125rem;
+  box-shadow: 0px 4px 8px 0px #6251dd33;
+}
+
+.detailsText {
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  gap: 3.75rem;
+}
+
+.titleAndAuthor {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 600;
+}
+
+.author {
+  font-size: 28px;
+  font-weight: 600;
+  color: #00000099;
+}
+
+.synopsisContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+.synopsis {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--secondary-title-color);
+}
+
+.synopsisText {
+  text-align: justify;
+  font-size: 16px;
+  color: var(--text-color);
+  line-height: 1.875rem;
+}
+
+.buttonContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: row-reverse;
+}
+
+.button {
+  display: flex;
+  gap: 4.75rem;
+  background-color: var(--button-color);
+  padding: 1.0313rem 1.25rem 1.0313rem 1.25rem;
+  border-radius: 4px;
+  color: #ffffff;
+  cursor: pointer;
+}
